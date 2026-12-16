@@ -4,11 +4,33 @@
     "description": "محمد سلامة، مهندس برمجيات أول (Full-stack مع تركيز على الـ Backend) وقائد تقني في بروكسل. أنظمة دفع موزّعة، تقنية مالية، وذكاء اصطناعي.",
     "lang": "ar",
     "dir": "rtl",
-    "alt": {
-      "label": "English",
-      "href": "../",
-      "lang": "en"
-    }
+    "langs": [
+      {
+        "code": "en",
+        "label": "English",
+        "short": "EN",
+        "path": ""
+      },
+      {
+        "code": "fr",
+        "label": "Français",
+        "short": "FR",
+        "path": "fr/"
+      },
+      {
+        "code": "es",
+        "label": "Español",
+        "short": "ES",
+        "path": "es/"
+      },
+      {
+        "code": "ar",
+        "label": "العربية",
+        "short": "ع",
+        "path": "ar/"
+      }
+    ],
+    "langLabel": "اللغة"
   },
   "person": {
     "name": "محمد سلامة",

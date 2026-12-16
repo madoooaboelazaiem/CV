@@ -170,6 +170,16 @@ def main():
                '<meta name="twitter:card" content="summary_large_image">']
     else:
         og += ['<meta name="twitter:card" content="summary">']
+    # hreflang alternates: every language page points at all the others (needs --url and meta.langs)
+    langs = meta.get("langs") or []
+    if a.url and langs:
+        me = next((l for l in langs if l.get("code") == meta.get("lang", "en")), None)
+        path = (me or {}).get("path", "")
+        if a.url.endswith(path):
+            root = a.url[: len(a.url) - len(path)] if path else a.url
+            for l in langs:
+                og.append(f'<link rel="alternate" hreflang="{html.escape(l["code"])}" href="{html.escape(root + l.get("path", ""), quote=True)}">')
+            og.append(f'<link rel="alternate" hreflang="x-default" href="{html.escape(root, quote=True)}">')
     data = json.dumps(content, ensure_ascii=False, indent=2).replace("</", "<\\/")
     out = (tpl.replace("{{CONTENT_JSON}}", data)
               .replace("{{TITLE}}", html.escape(meta.get("title", content.get("person", {}).get("name", "Portfolio"))))

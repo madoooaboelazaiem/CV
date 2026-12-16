@@ -105,5 +105,11 @@ if "systems" in c:
 for k, v in c.get("nav", {}).items():
     if k not in c and k != "contact": warn(f'nav.{k} points to a section that does not exist')
 
+for i, l in enumerate(c.get("meta", {}).get("langs", []) or []):
+    if not l.get("code") or "label" not in l: err(f"meta.langs[{i}] needs code and label")
+    p_ = l.get("path", "")
+    if p_ and not p_.endswith("/"): err(f'meta.langs[{i}].path "{p_}" must end with / (or be "" for the main page)')
+    if p_ and not os.path.exists(os.path.join(os.path.dirname(path) or ".", f'content.{p_.strip("/")}.json')):
+        warn(f'meta.langs lists "{l.get("code")}" but {os.path.join(os.path.dirname(path) or ".", "content." + p_.strip("/") + ".json")} does not exist')
 print(f"content check: {len(errors)} error(s), {len(warns)} warning(s)")
 sys.exit(1 if errors else 0)

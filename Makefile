@@ -1,4 +1,4 @@
-# make build      build dist/ (main site, dist/ar/ Arabic, dist/editorial/)
+# make build      build dist/ (main site, one folder per extra language e.g. dist/fr/, dist/editorial/)
 # make serve      build and open http://localhost:8000  (add /#edit to the URL to edit content in the browser)
 # make check      validate site/content.json, then warn about phone numbers in public files
 # make qa         screenshot every section on desktop and mobile, report JS errors and overflow
@@ -12,8 +12,6 @@ CARD     := $(wildcard assets/card.png)
 COMMON    = --content site/content.json --photo assets/photo.png --avatar assets/avatar.png \
             $(if $(CARD),--card $(CARD)) $(if $(CV),--cv $(CV))
 
-COMMON_AR = $(subst site/content.json,site/content.ar.json,$(COMMON))
-
 .PHONY: build serve check qa showcase clean
 
 build:
@@ -22,8 +20,10 @@ build:
 	  $(if $(ROOT),--url $(ROOT) --og-image $(ROOT)social-preview.png)
 	$(PY) scripts/build.py $(COMMON) --theme editorial --out dist/editorial/index.html \
 	  $(if $(ROOT),--url $(ROOT)editorial/ --og-image $(ROOT)social-preview.png)
-	@if [ -f site/content.ar.json ]; then mkdir -p dist/ar && $(PY) scripts/build.py $(COMMON_AR) --theme sketch --out dist/ar/index.html \
-	  $(if $(ROOT),--url $(ROOT)ar/ --og-image $(ROOT)social-preview.png); fi
+	@# every extra language: site/content.<lang>.json -> dist/<lang>/index.html (sketchbook theme)
+	@for f in site/content.*.json; do [ -f "$$f" ] || continue; l=$$(basename "$$f" .json); l=$${l#content.}; mkdir -p dist/$$l; \
+	  $(PY) scripts/build.py $(subst site/content.json,"$$f",$(COMMON)) --theme sketch --out dist/$$l/index.html \
+	  $(if $(ROOT),--url $(ROOT)$$l/ --og-image $(ROOT)social-preview.png) || exit 1; done
 	@cp docs/img/social-preview.png dist/social-preview.png 2>/dev/null || echo "note: docs/img/social-preview.png missing (run make showcase)"
 
 serve: build
@@ -32,7 +32,7 @@ serve: build
 
 check:
 	$(PY) scripts/validate_content.py
-	@if [ -f site/content.ar.json ]; then $(PY) scripts/validate_content.py site/content.ar.json; fi
+	@for f in site/content.*.json; do [ -f "$$f" ] || continue; $(PY) scripts/validate_content.py "$$f" || exit 1; done
 	$(PY) scripts/privacy_check.py
 
 qa: build

@@ -1,0 +1,1705 @@
+{
+  "meta": {
+    "title": "Mohamed Salama — Ingénieur logiciel senior, full-stack",
+    "description": "Mohamed Salama, ingénieur logiciel senior (full-stack, backend d’abord) et tech lead à Bruxelles. Systèmes de paiement distribués, FinTech et IA.",
+    "lang": "fr",
+    "dir": "ltr",
+    "langLabel": "Langue",
+    "langs": [
+      {
+        "code": "en",
+        "label": "English",
+        "short": "EN",
+        "path": ""
+      },
+      {
+        "code": "fr",
+        "label": "Français",
+        "short": "FR",
+        "path": "fr/"
+      },
+      {
+        "code": "es",
+        "label": "Español",
+        "short": "ES",
+        "path": "es/"
+      },
+      {
+        "code": "ar",
+        "label": "العربية",
+        "short": "ع",
+        "path": "ar/"
+      }
+    ]
+  },
+  "person": {
+    "name": "Mohamed Salama",
+    "firstName": "Mohamed",
+    "watermark": "SALAMA",
+    "monogram": "MS",
+    "brandSuffix": "Salama",
+    "email": "mohamedsalama.dev@gmail.com",
+    "location": "Bruxelles, Belgique",
+    "resumeFilename": "Mohamed-Salama-CV.pdf",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/madoooaboelazaiem"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/madoooaboelazaiem"
+      },
+      {
+        "label": "Kaggle",
+        "url": "https://kaggle.com/madoooaboelazaiem"
+      }
+    ]
+  },
+  "nav": {
+    "about": "À propos",
+    "ai": "IA",
+    "skills": "Compétences",
+    "work": "Projets",
+    "systems": "Systèmes",
+    "experience": "Parcours",
+    "achievements": "Réussites",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Mohamed Salama",
+    "titleLines": [
+      "Ingénieur logiciel",
+      "senior"
+    ],
+    "role": "Full-stack, backend d’abord.",
+    "rotPrefix": "Je construis",
+    "rotWords": [
+      "des systèmes distribués",
+      "des files de messages",
+      "des rails de paiement",
+      "des services NestJS",
+      "des interfaces React",
+      "l’orchestration de LLM",
+      "des workflows durables"
+    ],
+    "sub": "Tech lead avec plus de 8 ans d’expérience dans les paiements bancaires, l’analyse de trading et les startups FinTech. Les systèmes distribués et les files de messages sont ma force ; je livre aussi les interfaces par-dessus, et je construis l’IA sur des bases solides.",
+    "currentLabel": "Actuellement",
+    "current": "Paiements distribués, Keytrade Bank",
+    "hint": "Passez la souris pour voir sous le capot",
+    "hintTouch": "Glissez pour voir sous le capot",
+    "ctaWork": "Voir les projets",
+    "ctaTalk": "Parlons-en",
+    "ctaResume": "CV",
+    "avatarFace": {
+      "x": 0.5,
+      "y": 0.21,
+      "r": 0.3
+    },
+    "bigWord": "Portfolio",
+    "greeting": "Bonjour, je suis",
+    "labels": [
+      "Backend d’abord",
+      "Paiements",
+      "Full-stack",
+      "IA"
+    ],
+    "sketchHint": "survolez-moi pour voir le croquis",
+    "sketchHintTouch": "touchez-moi pour redessiner",
+    "ctaStory": "Suivre un paiement",
+    "stats": [
+      {
+        "value": 8,
+        "suffix": "+",
+        "label": "ans à construire du logiciel"
+      },
+      {
+        "value": 12,
+        "suffix": "+",
+        "label": "ingénieurs dirigés chez Sylndr"
+      },
+      {
+        "prefix": "92→",
+        "value": 99,
+        "suffix": "%",
+        "label": "de réussite du pipeline de paiement"
+      },
+      {
+        "prefix": "~",
+        "value": 10,
+        "suffix": "×",
+        "label": "croissance des ventes chez Sylndr"
+      }
+    ]
+  },
+  "marquee": [
+    "des systèmes distribués",
+    "full-stack",
+    "RabbitMQ",
+    "des files de messages",
+    "Kafka",
+    "NestJS",
+    "paiements",
+    "React",
+    "l’orchestration de LLM",
+    "gRPC",
+    "des workflows durables",
+    "Skills Claude",
+    "Inngest",
+    "Kubernetes"
+  ],
+  "story": {
+    "kicker": "Le parcours",
+    "heading": [
+      "Suivez un",
+      "paiement."
+    ],
+    "lede": "Faites défiler pour envoyer un paiement à travers le type de système que je construis. Chaque étape est un chapitre de ma carrière.",
+    "stepLabel": "Étape",
+    "statusLabel": "Statut",
+    "note": "Un croquis illustré d’un flux de paiement, pas une vraie transaction.",
+    "stops": [
+      {
+        "kind": "request",
+        "station": "Clic",
+        "status": "Initié",
+        "title": "Tout commence par un clic",
+        "text": "Chaque paiement commence sur un écran, et je construis aussi cette partie : React et React Native chez Sylndr, des tableaux de bord Vue.js chez Features Analytics et LocusKey.",
+        "from": [
+          "Sylndr",
+          "Features Analytics",
+          "LocusKey"
+        ],
+        "say": "Je construis aussi ce côté."
+      },
+      {
+        "kind": "route",
+        "station": "API",
+        "status": "Routé",
+        "title": "Par la porte d’entrée",
+        "text": "Des API et des services typés décident où il va. Membre fondateur de Sylndr, j’ai conçu l’architecture de microservices NestJS sur AWS et GCP avec plus de 15 intégrations, dont la passerelle de paiement Paymob, et dirigé plus de 12 ingénieurs.",
+        "from": [
+          "Sylndr"
+        ],
+        "say": "Esprit équipe fondatrice."
+      },
+      {
+        "kind": "queue",
+        "station": "File",
+        "status": "En file",
+        "title": "En file, jamais perdu",
+        "text": "Chez Keytrade Bank, le paiement devient un message. RabbitMQ et Kafka transportent paiements instantanés, domiciliations SEPA et virements SWIFT entre des services qui parlent gRPC et Protobuf.",
+        "from": [
+          "Keytrade Bank"
+        ],
+        "say": "Les files absorbent les pics."
+      },
+      {
+        "kind": "retry",
+        "station": "Relance",
+        "status": "Nouvel essai",
+        "title": "En cas d’échec, on temporise",
+        "text": "Une exécution orientée événements avec backoff exponentiel a remplacé les anciens jobs SQL des ordres permanents : 50 % plus rapide, et capable de monter en charge horizontalement.",
+        "from": [
+          "Keytrade Bank"
+        ],
+        "say": "Attendre, puis réessayer."
+      },
+      {
+        "kind": "breaker",
+        "station": "Disjoncteur",
+        "status": "Isolé",
+        "title": "Un enregistrement raté, pas une journée ratée",
+        "text": "Un enregistrement qui échoue en boucle est mis de côté et traité à part, et le lot continue de passer. J’ai conçu et développé seul ce disjoncteur « skip-record » : réussite du pipeline de 92 % à 99 %.",
+        "from": [
+          "Keytrade Bank"
+        ],
+        "say": "On l’écarte, on continue."
+      },
+      {
+        "kind": "watch",
+        "station": "Surveillance",
+        "status": "Vérifié",
+        "title": "Sous l’œil des métriques et des modèles",
+        "text": "Métriques de réussite et détection d’anomalies en temps réel sur Dynatrace et Elasticsearch. L’IA surveille avec moi depuis la surveillance des transactions à Nivelles ; aujourd’hui j’orchestre des LLM et je construis des skills Claude sur les mêmes bases.",
+        "from": [
+          "Keytrade Bank",
+          "Features Analytics",
+          "IA"
+        ],
+        "say": "Faire confiance, mais vérifier."
+      },
+      {
+        "kind": "settled",
+        "station": "Réglé",
+        "status": "Réglé",
+        "title": "Réglé. À vous.",
+        "text": "Plus de 8 ans, du premier clic à la dernière écriture comptable. Si vous construisez quelque chose qui fait circuler de l’argent ou des données, parlons-en.",
+        "from": [],
+        "say": "Fait. Et ensuite ?",
+        "cta": true
+      }
+    ],
+    "skippedLabel": "ignoré"
+  },
+  "about": {
+    "heading": [
+      "Bonjour, je suis",
+      "Mohamed."
+    ],
+    "paragraphs": [
+      "Je suis ingénieur full-stack et tech lead, avec un net penchant pour le backend. Chez Keytrade Bank, je travaille sur les systèmes distribués derrière les paiements bancaires numériques : services et files de messages qui transportent paiements instantanés, domiciliations SEPA, virements SWIFT et le reste des paiements particuliers et entreprises.",
+      "Auparavant, j’étais membre fondateur de Sylndr, une marketplace FinTech automobile financée par du capital-risque au Caire. J’y ai dirigé une équipe de plus de 12 développeurs (backend, frontend et mobile) et conçu l’architecture de la plateforme pendant une croissance des ventes d’environ dix fois.",
+      "L’IA fait partie de mon travail depuis mon premier poste en Belgique, où j’ai développé de la surveillance de transactions par IA à Nivelles. Aujourd’hui, je pilote la transformation IA avec des skills Claude et je construis des produits d’IA comme je construis des paiements : des workflows Inngest durables plutôt que des callbacks et du polling, une orchestration multi-LLM et des intégrations d’API propres.",
+      "En dehors de mon poste, j’ai créé mes propres produits numériques, dont un guide et planificateur de voyage et une première plateforme e-commerce."
+    ],
+    "resumeLabel": "Télécharger le CV",
+    "idCard": {
+      "heading": "Carte d’ingénieur",
+      "location": "Bruxelles · UE",
+      "nameLines": [
+        "Mohamed",
+        "Salama"
+      ],
+      "role": "Ingénieur logiciel senior, tech lead",
+      "meta": [
+        [
+          "Profil",
+          "Full-stack, backend d’abord"
+        ],
+        [
+          "Domaine",
+          "Systèmes distribués, paiements, IA"
+        ],
+        [
+          "Années",
+          "8+"
+        ]
+      ],
+      "balanceLabel": "Poids de la stack",
+      "balance": [
+        [
+          "Backend",
+          70
+        ],
+        [
+          "Frontend",
+          30
+        ]
+      ],
+      "code": [
+        "MS · 8+ YRS",
+        "GUC · CSE 2021"
+      ]
+    },
+    "facts": [
+      [
+        "Basé à",
+        "Bruxelles, Belgique"
+      ],
+      [
+        "Poste",
+        "Ingénieur logiciel senior, systèmes de paiement chez Keytrade Bank"
+      ],
+      [
+        "Profil",
+        "Full-stack, backend d’abord : Node.js, NestJS, files ; React, React Native, Vue"
+      ],
+      [
+        "Langage principal",
+        "TypeScript"
+      ],
+      [
+        "Startup",
+        "Membre fondateur et team lead, Sylndr"
+      ],
+      [
+        "Parcours",
+        "Plus de 8 ans en FinTech, analyse de trading et automobile"
+      ],
+      [
+        "Langues",
+        "Arabe, anglais, français, allemand"
+      ],
+      [
+        "Droit de travail",
+        "Autorisation de travail complète dans l’UE"
+      ]
+    ],
+    "quote": "D’abord des bases solides. Ensuite, laisser travailler les modèles."
+  },
+  "habits": {
+    "kicker": "Ma façon de travailler",
+    "heading": [
+      "Quatre habitudes derrière",
+      "chaque mise en production."
+    ],
+    "lede": "Ce qui ne change pas d’un système à l’autre.",
+    "items": [
+      {
+        "title": "Isoler l’échec",
+        "text": "Un enregistrement défaillant ne doit jamais bloquer tout le lot. Des disjoncteurs, des relances qui temporisent et des pannes qui restent contenues.",
+        "proof": "Réussite du pipeline de 92 % à 99 %"
+      },
+      {
+        "title": "Mesurer avant d’affirmer",
+        "text": "D’abord les métriques de réussite et les alertes d’anomalie, pour que les problèmes apparaissent sur un tableau de bord avant d’atteindre un client.",
+        "proof": "Détection d’anomalies en temps réel sur les paiements"
+      },
+      {
+        "title": "Rendre l’équipe plus rapide",
+        "text": "Runbooks, documentation d’architecture, standards de revue de code, CI/CD et mentorat, pour que les nouveaux livrent vite.",
+        "proof": "Onboarding 30 % plus rapide · plus de 12 ingénieurs dirigés"
+      },
+      {
+        "title": "L’IA sur des bases solides",
+        "text": "Des workflows durables plutôt que du polling, un orchestrateur qui vérifie le travail de chaque modèle, et des skills qui codifient la façon de construire de l’équipe.",
+        "proof": "Skills Claude · Inngest · orchestration multi-LLM"
+      }
+    ]
+  },
+  "ai": {
+    "heading": [
+      "L’IA, sur des bases",
+      "solides."
+    ],
+    "lede": "De l’IA appliquée depuis mon premier poste en Belgique. Aujourd’hui des skills Claude, des workflows LLM durables et une orchestration multi-modèles, conçus comme des systèmes de production.",
+    "pillars": [
+      {
+        "title": "Skills Claude",
+        "detail": "Transformation IA : conventions, architecture et historique des revues regroupés en skills, pour que les agents travaillent comme l’équipe.",
+        "tag": "Aujourd’hui"
+      },
+      {
+        "title": "Orchestration multi-LLM",
+        "detail": "Un modèle orchestrateur (maître) planifie et répartit ; des modèles exécutants travaillent ; l’orchestrateur valide et fusionne.",
+        "tag": "Projets perso"
+      },
+      {
+        "title": "Workflows durables",
+        "detail": "Des fonctions Inngest au lieu de callbacks ou de polling continu. Les étapes se relancent et reprennent ; attendre est un événement.",
+        "tag": "Projets perso"
+      },
+      {
+        "title": "Exploitation des modèles et API",
+        "detail": "Prompt engineering, sorties typées et intégrations d’API propres avec les fournisseurs de modèles.",
+        "tag": "Projets perso"
+      },
+      {
+        "title": "Surveillance des transactions par IA",
+        "detail": "Là où tout a commencé : un pipeline de modèles à arbres de décision sur des données de trading haute fréquence, Features Analytics, Nivelles.",
+        "tag": "2023 – 2024"
+      }
+    ]
+  },
+  "skills": {
+    "heading": [
+      "Le tableau périodique",
+      "de ma stack."
+    ],
+    "lede": "Chaque élément a été utilisé en production ou figure sur mon CV. Choisissez-en un pour voir où il a servi.",
+    "categories": [
+      [
+        "all",
+        "Tout"
+      ],
+      [
+        "lang",
+        "Langages"
+      ],
+      [
+        "back",
+        "Backend et messagerie"
+      ],
+      [
+        "arch",
+        "Architecture"
+      ],
+      [
+        "front",
+        "Frontend"
+      ],
+      [
+        "ai",
+        "IA"
+      ],
+      [
+        "fin",
+        "FinTech"
+      ],
+      [
+        "data",
+        "Données"
+      ],
+      [
+        "cloud",
+        "Cloud et DevOps"
+      ],
+      [
+        "obs",
+        "Observabilité"
+      ],
+      [
+        "ml",
+        "ML"
+      ]
+    ],
+    "items": [
+      {
+        "sym": "Ts",
+        "name": "TypeScript",
+        "cat": "lang",
+        "used": [
+          "Keytrade Bank",
+          "Sylndr",
+          "Projets perso"
+        ],
+        "note": "Mon langage principal, en backend comme en frontend, chez Keytrade Bank et Sylndr."
+      },
+      {
+        "sym": "Js",
+        "name": "JavaScript",
+        "cat": "lang",
+        "used": [
+          "Epicore",
+          "LocusKey",
+          "Projets perso"
+        ]
+      },
+      {
+        "sym": "Py",
+        "name": "Python",
+        "cat": "lang",
+        "used": [
+          "Features Analytics",
+          "Mémoire DHBW"
+        ]
+      },
+      {
+        "sym": "Jv",
+        "name": "Java",
+        "cat": "lang",
+        "used": [
+          "Features Analytics"
+        ],
+        "note": "Backend orienté objet pour l’analyse de trading."
+      },
+      {
+        "sym": "Sq",
+        "name": "SQL",
+        "cat": "lang",
+        "used": [
+          "Keytrade Bank",
+          "Features Analytics",
+          "Sylndr",
+          "Epicore",
+          "LocusKey"
+        ],
+        "note": "Optimisation de requêtes sur PostgreSQL, MySQL et MSSQL."
+      },
+      {
+        "sym": "No",
+        "name": "Node.js",
+        "cat": "back",
+        "used": [
+          "Keytrade Bank",
+          "Features Analytics",
+          "Sylndr",
+          "Epicore",
+          "LocusKey"
+        ],
+        "note": "Le runtime sous chacun de mes backends depuis 2019."
+      },
+      {
+        "sym": "Ne",
+        "name": "NestJS",
+        "cat": "back",
+        "used": [
+          "Sylndr"
+        ]
+      },
+      {
+        "sym": "Rq",
+        "name": "RabbitMQ",
+        "cat": "back",
+        "used": [
+          "Keytrade Bank"
+        ],
+        "note": "Files de messages pour les paiements bancaires numériques."
+      },
+      {
+        "sym": "Kf",
+        "name": "Kafka",
+        "cat": "back",
+        "used": [
+          "Keytrade Bank"
+        ]
+      },
+      {
+        "sym": "Gr",
+        "name": "gRPC",
+        "cat": "back",
+        "used": [
+          "Keytrade Bank"
+        ]
+      },
+      {
+        "sym": "Pb",
+        "name": "Protobuf",
+        "cat": "back",
+        "used": [
+          "Keytrade Bank"
+        ]
+      },
+      {
+        "sym": "Rs",
+        "name": "API REST",
+        "cat": "back",
+        "used": [
+          "Sylndr",
+          "Epicore"
+        ]
+      },
+      {
+        "sym": "Gq",
+        "name": "GraphQL",
+        "cat": "back",
+        "used": [
+          "Epicore"
+        ]
+      },
+      {
+        "sym": "Ws",
+        "name": "WebSockets",
+        "cat": "back",
+        "used": [
+          "Compétences clés"
+        ]
+      },
+      {
+        "sym": "Ex",
+        "name": "Express",
+        "cat": "back",
+        "used": [
+          "Epicore"
+        ]
+      },
+      {
+        "sym": "Ds",
+        "name": "Systèmes distribués",
+        "cat": "arch",
+        "used": [
+          "Keytrade Bank",
+          "Sylndr"
+        ],
+        "note": "Mon quotidien chez Keytrade Bank."
+      },
+      {
+        "sym": "Ed",
+        "name": "Orienté événements",
+        "cat": "arch",
+        "used": [
+          "Keytrade Bank"
+        ],
+        "note": "L’exécution orientée événements a rendu les ordres permanents 50 % plus rapides."
+      },
+      {
+        "sym": "Mc",
+        "name": "Microservices",
+        "cat": "arch",
+        "used": [
+          "Sylndr",
+          "Projets perso"
+        ]
+      },
+      {
+        "sym": "Cb",
+        "name": "Disjoncteurs",
+        "cat": "arch",
+        "used": [
+          "Keytrade Bank"
+        ],
+        "note": "Un disjoncteur « skip-record » a fait passer la réussite du pipeline de 92 % à 99 %."
+      },
+      {
+        "sym": "Ha",
+        "name": "Haute disponibilité",
+        "cat": "arch",
+        "used": [
+          "Sylndr"
+        ]
+      },
+      {
+        "sym": "Ag",
+        "name": "Passerelle d’API",
+        "cat": "arch",
+        "used": [
+          "Compétences clés"
+        ]
+      },
+      {
+        "sym": "Sm",
+        "name": "Service mesh",
+        "cat": "arch",
+        "used": [
+          "Compétences clés"
+        ]
+      },
+      {
+        "sym": "Re",
+        "name": "React",
+        "cat": "front",
+        "used": [
+          "Keytrade Bank",
+          "Sylndr"
+        ]
+      },
+      {
+        "sym": "Rn",
+        "name": "React Native",
+        "cat": "front",
+        "used": [
+          "Sylndr"
+        ],
+        "note": "Applications mobiles pour les acheteurs de Sylndr."
+      },
+      {
+        "sym": "Vu",
+        "name": "Vue.js",
+        "cat": "front",
+        "used": [
+          "Features Analytics",
+          "LocusKey",
+          "Projets perso"
+        ],
+        "note": "Des tableaux de bord qui rendent exploitables pour les clients des données de trading à haut débit."
+      },
+      {
+        "sym": "Cl",
+        "name": "Skills Claude",
+        "cat": "ai",
+        "used": [
+          "Transformation IA"
+        ],
+        "note": "Codifier les conventions, l’architecture et l’historique des revues d’une équipe en skills, pour que les agents travaillent comme les ingénieurs."
+      },
+      {
+        "sym": "Lo",
+        "name": "Orchestration de LLM",
+        "cat": "ai",
+        "used": [
+          "Projets perso"
+        ],
+        "note": "Architectures orchestrateur–exécutants (maître/esclave) : un modèle planifie et répartit, les exécutants travaillent, l’orchestrateur vérifie et fusionne."
+      },
+      {
+        "sym": "In",
+        "name": "Inngest",
+        "cat": "ai",
+        "used": [
+          "Projets perso"
+        ],
+        "note": "Des workflows durables pour les tâches d’IA, au lieu de callbacks ou de polling continu."
+      },
+      {
+        "sym": "Pe",
+        "name": "Prompt engineering",
+        "cat": "ai",
+        "used": [
+          "Projets perso",
+          "Transformation IA"
+        ]
+      },
+      {
+        "sym": "Ap",
+        "name": "Intégrations d’API d’IA",
+        "cat": "ai",
+        "used": [
+          "Projets perso"
+        ],
+        "note": "Brancher les fournisseurs de modèles aux produits par des intégrations propres et typées."
+      },
+      {
+        "sym": "Mh",
+        "name": "Exploitation des modèles",
+        "cat": "ai",
+        "used": [
+          "Projets perso"
+        ],
+        "note": "Faire travailler les modèles avec le bon contexte, les bons outils et les bons garde-fous."
+      },
+      {
+        "sym": "Sv",
+        "name": "Surveillance des transactions",
+        "cat": "ai",
+        "used": [
+          "Features Analytics"
+        ],
+        "note": "De l’IA sur des données de trading haute fréquence, mon premier poste en Belgique."
+      },
+      {
+        "sym": "Ip",
+        "name": "Paiements instantanés",
+        "cat": "fin",
+        "used": [
+          "Keytrade Bank"
+        ]
+      },
+      {
+        "sym": "Se",
+        "name": "SEPA",
+        "cat": "fin",
+        "used": [
+          "Keytrade Bank"
+        ]
+      },
+      {
+        "sym": "Sw",
+        "name": "SWIFT",
+        "cat": "fin",
+        "used": [
+          "Keytrade Bank"
+        ]
+      },
+      {
+        "sym": "So",
+        "name": "Ordres permanents",
+        "cat": "fin",
+        "used": [
+          "Keytrade Bank"
+        ]
+      },
+      {
+        "sym": "Gw",
+        "name": "Passerelles de paiement",
+        "cat": "fin",
+        "used": [
+          "Sylndr",
+          "LocusKey"
+        ],
+        "note": "Paymob chez Sylndr ; intégration de passerelles chez LocusKey."
+      },
+      {
+        "sym": "Pg",
+        "name": "PostgreSQL",
+        "cat": "data",
+        "used": [
+          "Keytrade Bank",
+          "Features Analytics",
+          "Sylndr",
+          "Epicore",
+          "LocusKey"
+        ]
+      },
+      {
+        "sym": "Rd",
+        "name": "Redis",
+        "cat": "data",
+        "used": [
+          "Keytrade Bank",
+          "Sylndr"
+        ]
+      },
+      {
+        "sym": "Mg",
+        "name": "MongoDB",
+        "cat": "data",
+        "used": [
+          "Sylndr",
+          "Epicore"
+        ]
+      },
+      {
+        "sym": "My",
+        "name": "MySQL",
+        "cat": "data",
+        "used": [
+          "Compétences clés"
+        ]
+      },
+      {
+        "sym": "Mq",
+        "name": "MSSQL",
+        "cat": "data",
+        "used": [
+          "Compétences clés"
+        ]
+      },
+      {
+        "sym": "Ar",
+        "name": "ArangoDB",
+        "cat": "data",
+        "used": [
+          "Compétences clés"
+        ]
+      },
+      {
+        "sym": "Aw",
+        "name": "AWS",
+        "cat": "cloud",
+        "used": [
+          "Keytrade Bank",
+          "Features Analytics",
+          "Sylndr",
+          "LocusKey"
+        ],
+        "note": "EC2, ECS, RDS, S3 et Lambda. Certifié AWS Cloud Practitioner."
+      },
+      {
+        "sym": "Gc",
+        "name": "GCP",
+        "cat": "cloud",
+        "used": [
+          "Sylndr"
+        ]
+      },
+      {
+        "sym": "K8",
+        "name": "Kubernetes",
+        "cat": "cloud",
+        "used": [
+          "Sylndr"
+        ],
+        "note": "Clusters de production avec pipelines de mise en production automatisés."
+      },
+      {
+        "sym": "Dk",
+        "name": "Docker",
+        "cat": "cloud",
+        "used": [
+          "Compétences clés"
+        ]
+      },
+      {
+        "sym": "Tf",
+        "name": "Terraform",
+        "cat": "cloud",
+        "used": [
+          "Keytrade Bank"
+        ],
+        "note": "Infrastructure as code en production sur AWS."
+      },
+      {
+        "sym": "Gl",
+        "name": "GitLab CI",
+        "cat": "cloud",
+        "used": [
+          "Sylndr"
+        ]
+      },
+      {
+        "sym": "Gh",
+        "name": "GitHub Actions",
+        "cat": "cloud",
+        "used": [
+          "Compétences clés"
+        ]
+      },
+      {
+        "sym": "Nx",
+        "name": "Nginx",
+        "cat": "cloud",
+        "used": [
+          "Compétences clés"
+        ]
+      },
+      {
+        "sym": "Dt",
+        "name": "Dynatrace",
+        "cat": "obs",
+        "used": [
+          "Keytrade Bank"
+        ]
+      },
+      {
+        "sym": "Es",
+        "name": "Elasticsearch",
+        "cat": "obs",
+        "used": [
+          "Keytrade Bank"
+        ]
+      },
+      {
+        "sym": "Dg",
+        "name": "Datadog",
+        "cat": "obs",
+        "used": [
+          "Compétences clés"
+        ]
+      },
+      {
+        "sym": "Cw",
+        "name": "CloudWatch",
+        "cat": "obs",
+        "used": [
+          "Compétences clés"
+        ]
+      },
+      {
+        "sym": "Tc",
+        "name": "Traçage distribué",
+        "cat": "obs",
+        "used": [
+          "Compétences clés"
+        ]
+      },
+      {
+        "sym": "Cv",
+        "name": "OpenCV",
+        "cat": "ml",
+        "used": [
+          "Mémoire DHBW"
+        ]
+      },
+      {
+        "sym": "Kr",
+        "name": "Keras",
+        "cat": "ml",
+        "used": [
+          "Mémoire DHBW"
+        ]
+      },
+      {
+        "sym": "Np",
+        "name": "NumPy",
+        "cat": "ml",
+        "used": [
+          "Mémoire DHBW"
+        ]
+      },
+      {
+        "sym": "Pd",
+        "name": "Pandas",
+        "cat": "ml",
+        "used": [
+          "Mémoire DHBW"
+        ]
+      }
+    ]
+  },
+  "work": {
+    "heading": [
+      "Ce que j’ai",
+      "construit."
+    ],
+    "lede": "Du full-stack à forte dominante backend : paiements bancaires numériques, une startup que j’ai cofondée, et les systèmes d’IA que je construis à côté.",
+    "projects": [
+      {
+        "title": "Paiements bancaires numériques",
+        "rail": "Paiements bancaires",
+        "org": "Keytrade Bank",
+        "period": "2024 – aujourd’hui",
+        "category": "Systèmes distribués, messagerie",
+        "visual": "pay",
+        "description": "Services et files de messages derrière les paiements particuliers et entreprises d’une banque européenne régulée : paiements instantanés, domiciliations SEPA, virements SWIFT, paiements mémo et ordres permanents.",
+        "points": [
+          "Traitement orienté événements sur RabbitMQ et Kafka, avec des contrats gRPC et Protobuf",
+          "Disjoncteur « skip-record » : réussite du pipeline de 92 % à 99 %",
+          "Exécution orientée événements avec backoff exponentiel : ordres permanents 50 % plus rapides",
+          "Observabilité en temps réel sur Dynatrace et Elasticsearch"
+        ],
+        "tags": [
+          "Node.js",
+          "TypeScript",
+          "RabbitMQ",
+          "Kafka",
+          "gRPC",
+          "Protobuf",
+          "PostgreSQL",
+          "Redis",
+          "React",
+          "AWS",
+          "Terraform"
+        ],
+        "notes": [
+          [
+            "Périmètre",
+            "Toute l’infrastructure de paiement particuliers et entreprises d’une institution financière européenne régulée."
+          ],
+          [
+            "Approche",
+            "Des services distribués qui communiquent par files et contrats typés ; les échecs sont isolés par enregistrement, relancés avec backoff et mesurés en temps réel."
+          ],
+          [
+            "Résultats",
+            "Réussite du pipeline de 92 % à 99 %, ordres permanents 50 % plus rapides, onboarding 30 % plus rapide grâce aux runbooks et à la documentation."
+          ]
+        ]
+      },
+      {
+        "title": "Fonder une marketplace FinTech",
+        "rail": "Sylndr",
+        "org": "Sylndr",
+        "period": "2022 – 2023",
+        "category": "Membre fondateur, team lead full-stack",
+        "visual": "syl",
+        "description": "Membre fondateur d’une marketplace FinTech automobile financée par du capital-risque (pré-amorçage de 12,6 M$). J’ai dirigé l’ingénierie et conçu la plateforme de bout en bout : microservices NestJS, web en React et applications React Native, derrière des transactions de véhicules de 20 à 25 000 $.",
+        "points": [
+          "Direction de plus de 12 développeurs en backend, frontend et mobile",
+          "Microservices NestJS sur AWS et GCP avec plus de 15 intégrations",
+          "Des ventes multipliées par environ 10 pendant mon passage"
+        ],
+        "tags": [
+          "NestJS",
+          "Node.js",
+          "React",
+          "React Native",
+          "PostgreSQL",
+          "MongoDB",
+          "Redis",
+          "Kubernetes",
+          "AWS",
+          "GCP"
+        ],
+        "notes": [
+          [
+            "Contexte",
+            "Pré-amorçage de 12,6 M$, l’un des plus importants d’Afrique. Transactions moyennes de 20 à 25 000 $."
+          ],
+          [
+            "Mon rôle",
+            "Membre fondateur et team lead : recrutement, standards de revue de code, GitLab CI/CD, rituels de sprint, encadrement des stagiaires."
+          ],
+          [
+            "Réalisations",
+            "Microservices multi-cloud, intégrations Paymob, Cequens et Twilio, planification des inspections, déploiements Kubernetes automatisés."
+          ]
+        ]
+      },
+      {
+        "title": "Orchestration multi-LLM",
+        "rail": "l’orchestration de LLM",
+        "org": "Projet perso",
+        "period": "En cours",
+        "category": "IA, orchestration",
+        "visual": "orch",
+        "description": "Une conception orchestrateur–exécutants (maître/esclave) : un modèle planifie la tâche et répartit les sous-tâches, des modèles exécutants les réalisent, et l’orchestrateur valide et fusionne avant de renvoyer quoi que ce soit.",
+        "points": [
+          "Chaque sous-tâche confiée au modèle le plus adapté",
+          "Résultats vérifiés et relancés avant d’être fusionnés",
+          "Des rôles définis par prompt engineering, exploités via les API des fournisseurs"
+        ],
+        "tags": [
+          "TypeScript",
+          "LLM APIs",
+          "Prompt engineering",
+          "Inngest"
+        ],
+        "notes": [
+          [
+            "Problème",
+            "Un seul prompt envoyé à un seul modèle est fragile pour un travail en plusieurs étapes."
+          ],
+          [
+            "Approche",
+            "Séparer planification et exécution : un modèle orchestrateur dirige les exécutants et garde la main sur la validation."
+          ]
+        ]
+      },
+      {
+        "title": "Workflows d’IA durables",
+        "rail": "Workflows Inngest",
+        "org": "Projet perso",
+        "period": "En cours",
+        "category": "IA, workflows",
+        "visual": "flow",
+        "description": "Des pipelines d’IA sur Inngest au lieu de callbacks ou de polling continu. Chaque étape se relance et reprend seule, et attendre est un événement, pas une boucle.",
+        "points": [
+          "Pas de boucle de polling autour des appels lents aux modèles",
+          "Une étape en échec se relance sans rejouer celles déjà terminées",
+          "Des tâches longues qui survivent aux déploiements et aux redémarrages"
+        ],
+        "tags": [
+          "TypeScript",
+          "Inngest",
+          "LLM APIs",
+          "Event-driven"
+        ],
+        "notes": [
+          [
+            "Problème",
+            "Les appels aux modèles sont lents et capricieux ; callbacks et polling en font du code de liaison fragile."
+          ],
+          [
+            "Approche",
+            "Des fonctions durables découpées en étapes, déclenchées par des événements, dont les attentes et relances sont gérées par le moteur de workflow."
+          ]
+        ]
+      },
+      {
+        "title": "Transformation IA avec des skills Claude",
+        "rail": "Skills Claude",
+        "org": "Transformation IA",
+        "period": "Aujourd’hui",
+        "category": "IA, outillage des équipes",
+        "visual": "skills",
+        "description": "Transformer les conventions, l’architecture et l’historique des revues d’une équipe en skills Claude, pour que les agents d’IA relisent et construisent comme les ingénieurs.",
+        "points": [
+          "Un skill par codebase et par discipline",
+          "Conventions et modes de défaillance connus codifiés pour les agents",
+          "L’IA dans le travail quotidien, sur une ingénierie solide"
+        ],
+        "tags": [
+          "Claude",
+          "Agent skills",
+          "Prompt engineering",
+          "Code review"
+        ],
+        "notes": [
+          [
+            "Objectif",
+            "Rendre l’IA utile sur de vraies codebases, pas seulement en démo."
+          ],
+          [
+            "Approche",
+            "Transformer le savoir des ingénieurs seniors en skills que l’agent charge à la demande."
+          ]
+        ]
+      },
+      {
+        "title": "Surveillance des transactions par IA",
+        "rail": "Surveillance des transactions",
+        "org": "Features Analytics",
+        "period": "2023 – 2024",
+        "category": "IA, trading, full-stack",
+        "visual": "surv",
+        "description": "Mon premier poste en Belgique, à Nivelles : surveillance et analyse par IA de données de trading haute fréquence, avec des tableaux de bord Vue.js pour des clients institutionnels.",
+        "points": [
+          "Pipeline de modèles à arbres de décision pour une analyse des transactions en quasi temps réel",
+          "Backend de calcul à haut débit en Java, Python et Node.js",
+          "Tableaux de bord Vue.js offrant une intelligence de marché exploitable"
+        ],
+        "tags": [
+          "Python",
+          "Java",
+          "Node.js",
+          "Vue.js",
+          "PostgreSQL",
+          "AWS"
+        ],
+        "notes": [
+          [
+            "Problème",
+            "Les clients institutionnels avaient besoin d’informations exploitables tirées de données de trading haute fréquence, et vite."
+          ],
+          [
+            "Ce que j’ai fait",
+            "Conception de la plateforme de bout en bout et optimisation du pipeline d’analyse IA avec des arbres de décision."
+          ],
+          [
+            "Résultat",
+            "Un traitement en quasi temps réel pour des analyses haute fréquence."
+          ]
+        ]
+      },
+      {
+        "title": "Suivi de la performance des cyclistes",
+        "rail": "Mémoire de R&D",
+        "org": "DHBW Stuttgart",
+        "period": "2020",
+        "category": "Recherche, vision par ordinateur",
+        "visual": "cv",
+        "description": "Mémoire de licence en tant qu’ingénieur R&D à Stuttgart : un système intelligent qui suit la performance des athlètes pour optimiser l’entraînement des cyclistes.",
+        "points": [
+          "Vision par ordinateur et machine learning",
+          "Réalisé en Allemagne, de mars à août 2020"
+        ],
+        "tags": [
+          "Python",
+          "OpenCV",
+          "NumPy",
+          "Pandas",
+          "Keras"
+        ],
+        "notes": [
+          [
+            "Objectif",
+            "Optimiser l’entraînement des cyclistes à partir de la performance mesurée."
+          ],
+          [
+            "Approche",
+            "Vision par ordinateur et machine learning sur des données d’athlètes."
+          ]
+        ]
+      }
+    ],
+    "sideLabel": "Projets perso sur GitHub",
+    "side": [
+      {
+        "title": "Rental Management App",
+        "detail": "Gestion locative full-stack pour bailleurs et propriétaires. TypeScript.",
+        "url": "https://github.com/madoooaboelazaiem/rental-management-app"
+      },
+      {
+        "title": "MovieTrailerEngine",
+        "detail": "Plateforme de découverte de films en microservices. Vue.js, Node.js.",
+        "url": "https://github.com/madoooaboelazaiem/MovieTrailerEngine"
+      },
+      {
+        "title": "Apartment Search Engine",
+        "detail": "Plateforme de recherche et de filtrage immobilier. JavaScript.",
+        "url": "https://github.com/madoooaboelazaiem/Apartment-Search-Engine"
+      }
+    ]
+  },
+  "systems": {
+    "heading": [
+      "Comment je",
+      "réfléchis."
+    ],
+    "lede": "Quatre systèmes, un composant à la fois. Cliquez sur un composant pour voir pourquoi il existe et quel compromis il fait.",
+    "items": [
+      {
+        "name": "Messagerie des paiements",
+        "context": "Keytrade Bank, 2024 – aujourd’hui",
+        "nodes": [
+          {
+            "title": "Canaux",
+            "summary": "Clients bancaires particuliers et entreprises",
+            "why": "Chaque paiement commence par une requête venant d’un canal bancaire.",
+            "tradeoff": "Des contrats stricts en bordure gardent le reste du système simple.",
+            "stack": "React · TypeScript"
+          },
+          {
+            "title": "Services",
+            "summary": "Services backend aux contrats typés",
+            "why": "Les services communiquent via gRPC et Protobuf : un changement de contrat est détecté à la compilation, pas en production.",
+            "tradeoff": "De la rigueur sur les schémas entre équipes, en échange d’évolutions sûres.",
+            "stack": "Node.js · gRPC · Protobuf"
+          },
+          {
+            "title": "Files de messages",
+            "summary": "Le travail passe par des files, pas par des appels",
+            "why": "Les files découplent producteurs et traitements, absorbent les pics et laissent chaque consommateur monter en charge seul.",
+            "tradeoff": "La cohérence à terme et l’idempotence deviennent votre affaire.",
+            "stack": "RabbitMQ · Kafka"
+          },
+          {
+            "title": "Traitements de paiement",
+            "summary": "Instantanés, SEPA, SWIFT, domiciliations, ordres permanents",
+            "why": "Chaque rail a ses règles, ses heures limites et ses modes de défaillance, donc chacun a son propre circuit de traitement.",
+            "tradeoff": "Plus de circuits à exploiter, mais le problème d’un rail reste sur ce rail.",
+            "stack": "Traitement orienté événements"
+          },
+          {
+            "title": "Isolation des échecs",
+            "summary": "Disjoncteur « skip-record » et relances avec backoff",
+            "why": "Un enregistrement en échec est isolé et le lot continue ; les échecs passagers sont relancés avec un backoff exponentiel.",
+            "tradeoff": "Les enregistrements isolés demandent un suivi dédié. Résultat : réussite de 92 % à 99 %.",
+            "stack": "Pattern disjoncteur"
+          },
+          {
+            "title": "Observabilité",
+            "summary": "Métriques de réussite et alertes d’anomalie",
+            "why": "Des métriques de réussite automatiques et une détection d’anomalies en temps réel remplacent les fouilles dans les logs de base de données.",
+            "tradeoff": "Un système de plus à exploiter, en échange de savoir avant les clients.",
+            "stack": "Dynatrace · Elasticsearch"
+          }
+        ]
+      },
+      {
+        "name": "Orchestration multi-LLM",
+        "context": "Projet perso",
+        "nodes": [
+          {
+            "title": "Tâche",
+            "summary": "Une tâche arrive sous forme d’événement",
+            "why": "Le travail entre comme un événement : il peut être mis en file, relancé et tracé comme n’importe quelle tâche.",
+            "stack": "Inngest event"
+          },
+          {
+            "title": "Orchestrateur",
+            "summary": "Le modèle maître planifie et répartit",
+            "why": "Planifier et faire sont séparés : un modèle découpe la tâche en sous-tâches et choisit un exécutant pour chacune.",
+            "tradeoff": "Un appel de modèle en plus au départ, en échange d’une meilleure répartition et d’un meilleur contrôle.",
+            "stack": "API LLM · prompt engineering"
+          },
+          {
+            "title": "Exécutants",
+            "summary": "Des modèles spécialisés exécutent les sous-tâches",
+            "why": "Chaque sous-tâche va au modèle le plus adapté, en parallèle quand c’est possible.",
+            "tradeoff": "Plus de fournisseurs et de prompts à maintenir.",
+            "stack": "Plusieurs API LLM"
+          },
+          {
+            "title": "Validation",
+            "summary": "L’orchestrateur vérifie chaque résultat",
+            "why": "Les résultats sont vérifiés avant qu’on s’y fie ; une vérification ratée renvoie la sous-tâche.",
+            "tradeoff": "De la latence contre de la fiabilité.",
+            "stack": "Sorties typées · relances"
+          },
+          {
+            "title": "Résultat",
+            "summary": "Sortie fusionnée et validée",
+            "why": "Seule une sortie validée et fusionnée quitte le système.",
+            "stack": "TypeScript"
+          }
+        ]
+      },
+      {
+        "name": "Workflow d’IA durable",
+        "context": "Projet perso",
+        "nodes": [
+          {
+            "title": "Événement",
+            "summary": "Quelque chose se produit, une fonction démarre",
+            "why": "Ni cron ni polling : le workflow est déclenché par un événement.",
+            "stack": "Inngest event"
+          },
+          {
+            "title": "step.run",
+            "summary": "Chaque étape est relancée et mémorisée",
+            "why": "Si l’appel au modèle échoue à l’étape 3, les étapes 1 et 2 ne sont pas rejouées.",
+            "tradeoff": "Le code est découpé en étapes explicites.",
+            "stack": "Inngest step.run"
+          },
+          {
+            "title": "Appel LLM",
+            "summary": "Lent, capricieux, coûteux, isolé dans une étape",
+            "why": "L’appel au modèle a ses propres relances et son délai, sans code de liaison autour.",
+            "stack": "LLM API"
+          },
+          {
+            "title": "waitForEvent",
+            "summary": "Pause jusqu’à ce que quelque chose arrive",
+            "why": "Attendre une relecture humaine ou un webhook ne coûte rien : aucune boucle qui demande « c’est fini ? »",
+            "tradeoff": "Le flux est piloté par les événements, donc bien les nommer compte.",
+            "stack": "Inngest step.waitForEvent"
+          },
+          {
+            "title": "Terminé",
+            "summary": "Un événement de fin pour qui en a besoin",
+            "why": "Les systèmes en aval réagissent à l’événement de fin au lieu d’interroger le statut.",
+            "stack": "Event-driven"
+          }
+        ]
+      },
+      {
+        "name": "Plateforme marketplace",
+        "context": "Sylndr, 2022 – 2023",
+        "nodes": [
+          {
+            "title": "Clients",
+            "summary": "Applications web et mobiles pour les acheteurs",
+            "why": "React sur le web et React Native sur mobile, sur un seul backend partagé.",
+            "tradeoff": "Des API partagées imposent un versioning soigneux entre applications.",
+            "stack": "React · React Native"
+          },
+          {
+            "title": "Microservices",
+            "summary": "Services NestJS en TypeScript",
+            "why": "Des services séparés permettent à une équipe de plus de 12 personnes de livrer en parallèle.",
+            "tradeoff": "Plus de pièces mobiles qu’un monolithe ; ça vaut le coup à cette taille d’équipe.",
+            "stack": "NestJS · REST"
+          },
+          {
+            "title": "Planification",
+            "summary": "Calendrier d’inspection et de livraison",
+            "why": "Coordonne les visites à l’entrepôt et la livraison à domicile des acheteurs.",
+            "tradeoff": "Développé en interne car au cœur du parcours d’achat.",
+            "stack": "Système de calendrier sur mesure"
+          },
+          {
+            "title": "Intégrations",
+            "summary": "Plus de 15 API tierces",
+            "why": "Paiements, SMS et autres fournisseurs branchés sur la plateforme.",
+            "tradeoff": "Toute API externe peut tomber ; isolez chacune.",
+            "stack": "Paymob · Cequens · Twilio"
+          },
+          {
+            "title": "Plateforme",
+            "summary": "Kubernetes sur AWS et GCP",
+            "why": "Du multi-cloud hautement disponible, avec des mises en production automatisées à la place des déploiements manuels.",
+            "tradeoff": "De la complexité opérationnelle en échange de la résilience.",
+            "stack": "Kubernetes · GitLab CI"
+          }
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "heading": [
+      "Formation et",
+      "parcours."
+    ],
+    "items": [
+      {
+        "year": "2024",
+        "label": "Keytrade Bank",
+        "kind": "Poste",
+        "role": "Ingénieur logiciel senior, systèmes de paiement",
+        "org": "Keytrade Bank",
+        "place": "Bruxelles, Belgique",
+        "period": "Octobre 2024 – aujourd’hui",
+        "summary": "Systèmes distribués et messagerie pour les paiements bancaires numériques d’une institution financière européenne régulée.",
+        "points": [
+          "Services backend et files de messages (RabbitMQ, Kafka, gRPC) pour les paiements particuliers et entreprises : paiements instantanés, domiciliations SEPA, SWIFT, paiements mémo et ordres permanents.",
+          "Disjoncteur « skip-record » conçu et développé en autonomie : réussite du pipeline de 92 % à 99 %.",
+          "Exécution orientée événements avec backoff exponentiel : 50 % de performance en plus et montée en charge horizontale.",
+          "Observabilité avec métriques de réussite automatiques et détection d’anomalies en temps réel sur Dynatrace et Elasticsearch.",
+          "Temps d’onboarding réduit de 30 % grâce aux runbooks, à la documentation d’architecture et au mentorat ; Terraform en production sur AWS."
+        ],
+        "tags": [
+          "Node.js",
+          "TypeScript",
+          "RabbitMQ",
+          "Kafka",
+          "gRPC",
+          "Protobuf",
+          "PostgreSQL",
+          "Redis",
+          "React",
+          "AWS",
+          "Terraform",
+          "Dynatrace",
+          "Elasticsearch"
+        ]
+      },
+      {
+        "year": "2023",
+        "label": "Features Analytics",
+        "kind": "Poste",
+        "role": "Ingénieur logiciel, surveillance et analyse des transactions par IA",
+        "org": "Features Analytics",
+        "place": "Nivelles, Belgique",
+        "period": "Juillet 2023 – septembre 2024",
+        "summary": "Mon premier poste en Belgique : de l’IA sur des données de trading haute fréquence pour des clients institutionnels, en full-stack.",
+        "points": [
+          "Conception d’une plateforme full-stack reliant un backend de calcul à haut débit à des tableaux de bord Vue.js.",
+          "Optimisation du pipeline d’analyse des modèles d’IA avec des arbres de décision, pour traiter les transactions en quasi temps réel."
+        ],
+        "tags": [
+          "Java",
+          "Python",
+          "Node.js",
+          "Vue.js",
+          "PostgreSQL",
+          "AWS"
+        ]
+      },
+      {
+        "year": "2022",
+        "label": "Sylndr",
+        "kind": "Équipe fondatrice",
+        "role": "Membre fondateur, ingénieur full-stack et team lead",
+        "org": "Sylndr",
+        "place": "Le Caire, Égypte",
+        "period": "Septembre 2022 – juillet 2023",
+        "summary": "Membre fondateur d’une marketplace FinTech automobile financée par du capital-risque (pré-amorçage de 12,6 M$), avec des transactions moyennes de 20 à 25 000 $ et des ventes multipliées par environ 10 pendant mon passage.",
+        "points": [
+          "Direction de plus de 12 développeurs en backend, frontend et mobile ; mise en place des standards de revue de code, de GitLab CI/CD et des rituels de sprint.",
+          "Architecture d’une plateforme de microservices multi-cloud hautement disponible sur AWS et GCP, avec plus de 15 intégrations tierces.",
+          "Déploiement de Kubernetes en production avec des pipelines de mise en production automatisés.",
+          "Développement du système de planification et de calendrier des inspections de véhicules.",
+          "Recrutement technique et encadrement de stagiaires."
+        ],
+        "tags": [
+          "NestJS",
+          "Node.js",
+          "TypeScript",
+          "React",
+          "React Native",
+          "PostgreSQL",
+          "Redis",
+          "MongoDB",
+          "Kubernetes",
+          "AWS",
+          "GCP",
+          "GitLab CI"
+        ]
+      },
+      {
+        "year": "2021",
+        "label": "Epicore",
+        "kind": "Poste",
+        "role": "Ingénieur logiciel full-stack",
+        "org": "Epicore",
+        "place": "Le Caire, Égypte",
+        "period": "Avril 2021 – septembre 2022",
+        "summary": "Trois applications e-commerce full-stack livrées en équipe agile.",
+        "points": [
+          "Développement de 3 applications e-commerce full-stack sur un backend monolithique.",
+          "Conception d’API REST et GraphQL avec une attention particulière à l’optimisation des requêtes.",
+          "Optimisation de PostgreSQL et MongoDB pour le temps de réponse et le débit."
+        ],
+        "tags": [
+          "Node.js",
+          "Express",
+          "GraphQL",
+          "PostgreSQL",
+          "MongoDB"
+        ]
+      },
+      {
+        "year": "2020",
+        "label": "DHBW Stuttgart",
+        "kind": "Recherche",
+        "role": "Ingénieur R&D, mémoire de licence",
+        "org": "DHBW Stuttgart",
+        "place": "Stuttgart, Allemagne",
+        "period": "Mars 2020 – août 2020",
+        "summary": "Un système intelligent de suivi de la performance des athlètes, par vision par ordinateur et machine learning, pour optimiser l’entraînement des cyclistes.",
+        "points": [
+          "Pipeline de vision par ordinateur avec OpenCV.",
+          "Machine learning avec Keras, NumPy et Pandas."
+        ],
+        "tags": [
+          "Python",
+          "OpenCV",
+          "NumPy",
+          "Pandas",
+          "Keras"
+        ]
+      },
+      {
+        "year": "2019",
+        "label": "LocusKey",
+        "kind": "Poste",
+        "role": "Développeur full-stack",
+        "org": "LocusKey",
+        "place": "Le Caire, Égypte",
+        "period": "Juin 2019 – mars 2020",
+        "summary": "Backend d’une plateforme touristique en démarrage.",
+        "points": [
+          "Architecture de l’infrastructure backend intégrant passerelles de paiement, notifications push et API de réservation tierces.",
+          "Conception et gestion du pipeline de déploiement.",
+          "Mentorat de développeurs juniors sur l’architecture backend, la conception d’API et le déploiement."
+        ],
+        "tags": [
+          "Node.js",
+          "PostgreSQL",
+          "Vue.js",
+          "AWS EC2",
+          "AWS RDS"
+        ]
+      },
+      {
+        "year": "2016",
+        "label": "GUC",
+        "kind": "Formation",
+        "role": "Licence en informatique et ingénierie",
+        "org": "Université allemande du Caire",
+        "place": "Le Caire, Égypte",
+        "period": "Septembre 2016 – juillet 2021",
+        "summary": "Licence, avec un mémoire de fin d’études réalisé en tant qu’ingénieur R&D à la DHBW Stuttgart.",
+        "points": [],
+        "tags": []
+      }
+    ],
+    "moreLabel": "Plus de résultats",
+    "lessLabel": "Moins de résultats",
+    "visiblePoints": 3
+  },
+  "learning": {
+    "heading": [
+      "Toujours",
+      "en apprentissage."
+    ],
+    "lede": "D’un mémoire en vision par ordinateur en Allemagne à l’orchestration de LLM aujourd’hui, avec une certification cloud et deux langues en cours.",
+    "items": [
+      {
+        "title": "Orchestration de LLM et workflows durables",
+        "detail": "En autodidacte : systèmes multi-modèles, Inngest, prompt engineering",
+        "when": "En cours"
+      },
+      {
+        "title": "AWS Certified Cloud Practitioner",
+        "detail": "Amazon Web Services",
+        "when": "2023 – 2026"
+      },
+      {
+        "title": "Ingénieur R&D, mémoire de licence",
+        "detail": "DHBW Stuttgart, vision par ordinateur et ML",
+        "when": "2020"
+      },
+      {
+        "title": "Licence en informatique et ingénierie",
+        "detail": "Université allemande du Caire",
+        "when": "2016 – 2021"
+      },
+      {
+        "title": "Français et allemand",
+        "detail": "Niveau conversation et niveau de base, en progrès",
+        "when": "En cours"
+      }
+    ]
+  },
+  "achievements": {
+    "heading": [
+      "Fier de",
+      "ces moments."
+    ],
+    "hint": "Glissez sur le côté",
+    "items": [
+      {
+        "big": "Jour 1",
+        "title": "Membre fondateur",
+        "detail": "Dans l’équipe fondatrice de Sylndr, une marketplace FinTech au pré-amorçage de 12,6 M$.",
+        "org": "Sylndr"
+      },
+      {
+        "value": 12,
+        "suffix": "+",
+        "title": "Développeurs dirigés",
+        "detail": "En backend, frontend et mobile.",
+        "org": "Sylndr"
+      },
+      {
+        "prefix": "92→",
+        "value": 99,
+        "suffix": "%",
+        "title": "Taux de réussite du pipeline de paiement",
+        "detail": "Un disjoncteur « skip-record » que j’ai conçu et développé seul.",
+        "org": "Keytrade Bank"
+      },
+      {
+        "prefix": "~",
+        "value": 10,
+        "suffix": "×",
+        "title": "Croissance des ventes pendant mon passage",
+        "detail": "Sur la plateforme que mon équipe a construite et exploitée.",
+        "org": "Sylndr"
+      },
+      {
+        "value": 50,
+        "suffix": "%",
+        "title": "Exécution des paiements plus rapide",
+        "detail": "Traitement orienté événements avec backoff exponentiel.",
+        "org": "Keytrade Bank"
+      },
+      {
+        "value": 30,
+        "suffix": "%",
+        "title": "Onboarding des ingénieurs plus rapide",
+        "detail": "Runbooks, documentation d’architecture et mentorat structuré.",
+        "org": "Keytrade Bank"
+      },
+      {
+        "value": 15,
+        "suffix": "+",
+        "title": "API tierces intégrées",
+        "detail": "Paiements, SMS et planification sur une plateforme multi-cloud.",
+        "org": "Sylndr"
+      },
+      {
+        "value": 8,
+        "suffix": "+",
+        "title": "Ans d’ingénierie logicielle",
+        "detail": "Paiements, analyse de trading et FinTech automobile.",
+        "org": "Full-stack"
+      }
+    ]
+  },
+  "contact": {
+    "heading": [
+      "Construisons",
+      "quelque chose ensemble"
+    ],
+    "emailCta": "Écrivez-moi",
+    "resumeLabel": "CV (PDF, en anglais)"
+  },
+  "footer": {
+    "left": "© 2026 Mohamed Salama",
+    "right": "Bruxelles, Belgique"
+  }
+}

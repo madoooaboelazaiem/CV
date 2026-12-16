@@ -106,6 +106,7 @@ The metaphor fits payment and backend engineers. For other domains keep the mech
 
 ### Languages and right-to-left
 - `meta.lang` (`en`, `ar`, …) and `meta.dir` (`ltr` / `rtl`; Arabic, Hebrew, Persian and Urdu default to `rtl`).
-- `meta.alt: {label, href, lang}` adds a language switch to the nav (e.g. English page → `{"label":"العربية","href":"ar/index.html","lang":"ar"}`, Arabic page → `{"label":"English","href":"../","lang":"en"}`).
-- A second language lives in its own file (`site/content.ar.json`), built to `dist/ar/`. Keep it in step with `content.json` by hand: when you change a fact in one, change it in the other.
+- `meta.langs: [{code, label, short, path}]` adds a language menu to the nav; `path` is relative to the site root (`""` for the main page, `"fr/"`, `"ar/"`). Put the same list in every content file; with `--url` the build also writes hreflang links. `meta.langLabel` names the menu for screen readers ("Langue", "اللغة"). Example: `[{"code":"en","label":"English","short":"EN","path":""},{"code":"fr","label":"Français","short":"FR","path":"fr/"},{"code":"ar","label":"العربية","short":"ع","path":"ar/"}]`.
+- Legacy: `meta.alt: {label, href, lang}` (a single switch link) still works when `meta.langs` is absent; it adds a language switch to the nav (e.g. English page → `{"label":"العربية","href":"ar/index.html","lang":"ar"}`, Arabic page → `{"label":"English","href":"../","lang":"en"}`).
+- Each extra language lives in its own file (`site/content.fr.json`, `site/content.ar.json`…), built to `dist/<lang>/`. Keep it in step with `content.json` by hand: when you change a fact in one, change it in the other.
 - In right-to-left pages the layout mirrors (hero, doodles, story direction, achievement scroll); numbers stay left-to-right. Arabic uses Lalezar (headings), Marhey (handwritten accents) and Tajawal (body).

@@ -4,11 +4,33 @@
     "description": "Mohamed Salama, Senior Software Engineer (full-stack, backend-first) and tech lead in Brussels. Distributed payment systems, FinTech and AI.",
     "lang": "en",
     "dir": "ltr",
-    "alt": {
-      "label": "العربية",
-      "href": "ar/index.html",
-      "lang": "ar"
-    }
+    "langs": [
+      {
+        "code": "en",
+        "label": "English",
+        "short": "EN",
+        "path": ""
+      },
+      {
+        "code": "fr",
+        "label": "Français",
+        "short": "FR",
+        "path": "fr/"
+      },
+      {
+        "code": "es",
+        "label": "Español",
+        "short": "ES",
+        "path": "es/"
+      },
+      {
+        "code": "ar",
+        "label": "العربية",
+        "short": "ع",
+        "path": "ar/"
+      }
+    ],
+    "langLabel": "Language"
   },
   "person": {
     "name": "Mohamed Salama",
