@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/madoooaboelazaiem/portfolio/actions/workflows/pages.yml"><img src="https://github.com/madoooaboelazaiem/portfolio/actions/workflows/pages.yml/badge.svg" alt="Deploy status"></a>
+  <a href="https://github.com/madoooaboelazaiem/CV/actions/workflows/pages.yml"><img src="https://github.com/madoooaboelazaiem/CV/actions/workflows/pages.yml/badge.svg" alt="Deploy status"></a>
   <a href="https://madoooaboelazaiem.github.io/CV/"><img src="https://img.shields.io/badge/live-site-1C2B4A" alt="Live site"></a>
   <img src="https://img.shields.io/badge/runtime_dependencies-none-2F7A4F" alt="No runtime dependencies">
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-blue" alt="Code: MIT"></a>
@@ -13,7 +13,7 @@
 
 An interactive portfolio built from a CV. One self-contained HTML file per theme: no framework, no bundler, no external JavaScript. Every word on the page comes from [`site/content.json`](site/content.json), so updating it means editing text, not code.
 
-**Live:** [https://madoooaboelazaiem.github.io/portfolio/](https://madoooaboelazaiem.github.io/CV/) · **Editorial theme:** [https://madoooaboelazaiem.github.io/editorial/](https://madoooaboelazaiem.github.io/CV/editorial/)
+**Live:** [https://madoooaboelazaiem.github.io/CV/](https://madoooaboelazaiem.github.io/CV/) · **العربية:** [https://madoooaboelazaiem.github.io/CV/ar/](https://madoooaboelazaiem.github.io/CV/ar/) · **Editorial theme:** [https://madoooaboelazaiem.github.io/CV/editorial/](https://madoooaboelazaiem.github.io/CV/editorial/)
 
 ## Contents
 
@@ -37,12 +37,15 @@ An interactive portfolio built from a CV. One self-contained HTML file per theme
 | Section | What it does |
 |---|---|
 | **Hero** | Giant outlined word, a 3D character that draws itself in pencil then colours in, doodles, taped labels. Hovering erases the colour back to pencil. |
+| **In numbers** | A count-up band of headline figures from the CV. |
+| **Follow one payment** | A pinned scroll story: one payment travels through hand-drawn stations (tap, API, queue, retry, breaker, watch, settled) and each station is a chapter of the career, with the character hopping along and a rubber-stamp status. Optional. |
 | **About** | Short bio, a sticky-note ID card with a stack-weight bar, quick facts. |
+| **How I work** | Four habits, each with a handwritten proof line. Optional. |
 | **AI** | Live demo of orchestrator-to-worker model routing, and polling versus a durable workflow. Optional. |
 | **Skills** | Periodic table of the stack. Filter by group, click an element to see where it was used. |
 | **Work** | Project carousel with a hand-built animated mockup per project and expandable case notes. |
 | **Systems** | Clickable architecture flows: why each component exists and what it trades off. Optional. |
-| **Experience** | Year rail and detail panel, newest first. |
+| **Experience** | Year rail and detail panel, newest first, with a "More outcomes" toggle. |
 | **Achievements** | Pinned horizontal scroll of taped cards with count-up numbers. |
 | **Contact** | Email, links, résumé download. |
 
@@ -54,9 +57,11 @@ Two themes from the same content:
 | Look | Graph paper, tape, doodles, Anton and Caveat | Cream and navy magazine, Inter Tight and Instrument Serif |
 | Hero | Character sketches itself, hover erases to pencil | Halftone portrait; scratch it to reveal code, queues and the character, which looks at the cursor |
 
-Also: light and dark themes, a built-in [content editor](#editing-the-content), respect for `prefers-reduced-motion`, and a keyboard-friendly layout with a skip link and visible focus.
+Also: an Arabic version with a mirrored right-to-left layout (`/ar/`), light and dark themes, a built-in [content editor](#editing-the-content), respect for `prefers-reduced-motion`, and a keyboard-friendly layout with a skip link and visible focus.
 
 ## Preview
+
+<p align="center"><img src="docs/img/story.jpg" alt="Follow one payment: the slip parked at the circuit breaker, with the character and a rubber-stamp status" width="820"></p>
 
 <table>
   <tr>
@@ -77,7 +82,7 @@ Also: light and dark themes, a built-in [content editor](#editing-the-content), 
   <tr>
     <td width="25%"><img src="docs/img/mobile-hero.jpg" alt="Mobile hero"></td>
     <td width="25%"><img src="docs/img/mobile-work.jpg" alt="Mobile projects"></td>
-    <td width="50%"><img src="docs/img/editorial-reveal.jpg" alt="Editorial theme: scratch reveal"></td>
+    <td width="50%"><img src="docs/img/ar-hero.jpg" alt="Arabic version, right-to-left"></td>
   </tr>
 </table>
 
@@ -86,8 +91,8 @@ Also: light and dark themes, a built-in [content editor](#editing-the-content), 
 Requires Python 3.9+. No Node.
 
 ```bash
-git clone https://github.com/madoooaboelazaiem/portfolio.git
-cd portfolio
+git clone https://github.com/madoooaboelazaiem/CV.git
+cd CV
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
@@ -115,7 +120,7 @@ All copy lives in [`site/content.json`](site/content.json). The full field list 
 
 **1. Edit in the browser, save on GitHub (no tools needed)**
 
-1. Open your live site with `#edit` on the end: `https://madoooaboelazaiem.github.io/portfolio/#edit`
+1. Open your live site with `#edit` on the end: `https://madoooaboelazaiem.github.io/CV/#edit`
 2. Change the JSON in the side panel and press **Preview** to see it.
 3. Press **Copy JSON**.
 4. On GitHub open `site/content.json`, click the pencil icon, paste over everything, **Commit changes**.
@@ -124,6 +129,8 @@ All copy lives in [`site/content.json`](site/content.json). The full field list 
 > Anyone can open `#edit` on your live site, but what they type exists only in their own browser tab. Nothing changes on your site unless someone commits to this repository.
 
 > **Download index.html** in the panel is for hosting the single file somewhere else. On GitHub Pages the site is rebuilt from `site/content.json` on every push, so a downloaded file is overwritten by the next deploy. Use **Copy JSON** here.
+
+**Arabic page:** its text lives in [`site/content.ar.json`](site/content.ar.json) and is edited the same way (open `/ar/#edit`). When a fact changes, change it in both files.
 
 **2. Edit the file directly**
 
@@ -167,6 +174,7 @@ After changing images, run `make showcase` to refresh the README screenshots and
 ```
 .
 ├── site/content.json            all site text: the one file you edit
+├── site/content.ar.json         Arabic text, built to /ar/ (optional; delete it to drop the Arabic page)
 ├── assets/                      avatar.png, photo.png, card.png, cv.pdf
 ├── templates/                   template-sketch.html, template.html (editorial)
 ├── scripts/
@@ -197,7 +205,7 @@ gh auth login        # once
 ./scripts/gh-setup.sh
 ```
 
-It runs the privacy check, creates the repo, sets the description, website and topics, switches Pages to **GitHub Actions**, and pushes. Your site appears at `https://madoooaboelazaiem.github.io/portfolio/` after the first workflow run (about a minute). Watch it in the **Actions** tab.
+It runs the privacy check, creates the repo, sets the description, website and topics, switches Pages to **GitHub Actions**, and pushes. Your site appears at `https://madoooaboelazaiem.github.io/CV/` after the first workflow run (about a minute). Watch it in the **Actions** tab.
 
 ### Option B: by hand
 
@@ -230,7 +238,7 @@ A checklist that turns the repo into something worth clicking:
 - [ ] **Social preview**: **Settings → General → Social preview → Edit → Upload** `docs/img/social-preview.png` (1280×640). This is the image shown when the repo link is shared. GitHub has no API for it, so it is manual.
 - [ ] **Pin the repo** on your profile: profile page → **Customize your pins**.
 - [ ] **Profile README**: create a repo named exactly `madoooaboelazaiem`, add a `README.md`, and paste [`docs/profile-README.md`](docs/profile-README.md). It shows the animated preview on your profile, linked to the live site.
-- [ ] **Website link** in your GitHub profile settings, your LinkedIn *Featured* section and your email signature: `https://madoooaboelazaiem.github.io/portfolio/`.
+- [ ] **Website link** in your GitHub profile settings, your LinkedIn *Featured* section and your email signature: `https://madoooaboelazaiem.github.io/CV/`.
 - [ ] **README images**: run `make showcase` after any visual change so the GIF and screenshots match the live site.
 - [ ] **Releases (optional)**: tag `v1.0.0` after a big redesign so there is a visible history.
 
@@ -252,6 +260,7 @@ This repository and the site are public. Check:
 |---|---|
 | Colours | The `:root { … }` block near the top of `templates/template-sketch.html` (and the dark-theme blocks right after it) |
 | Fonts | The Google Fonts `<link>` in `<head>` and the `--display` / `--serif` variables |
+| The scroll story | `story.stops` in `content.json`: station, status stamp, title, text, speech bubble. `kind` picks the drawing (see [`docs/content-schema.md`](docs/content-schema.md)) |
 | Hero word, labels, hints | `hero.bigWord`, `hero.labels`, `hero.sketchHint` in `content.json` |
 | Section order or a new section | The section markup in the template and the `ORDER` array in its script |
 | A project's animated mockup | The `VIS` object in the template; see [`docs/motion.md`](docs/motion.md) |
