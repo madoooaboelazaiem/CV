@@ -20,7 +20,7 @@ except json.JSONDecodeError as e:
     err(f"Not valid JSON: {e.msg} at line {e.lineno}, column {e.colno}. Usual causes: a missing comma, a trailing comma, or an unescaped \" inside text.")
     sys.exit(1)
 
-SECTIONS = {"ai", "skills", "work", "systems", "experience", "learning", "achievements", "contact"}
+SECTIONS = {"story", "habits", "ai", "skills", "work", "systems", "experience", "learning", "achievements", "contact"}
 KNOWN = SECTIONS | {"meta", "person", "nav", "hero", "marquee", "about", "footer"}
 for k in c:
     if k not in KNOWN: warn(f'Unknown top-level key "{k}" (ignored by the site). Typo?')
@@ -77,6 +77,26 @@ if "achievements" in c:
         if "big" not in a and not isinstance(a.get("value"), (int, float)):
             err(f'achievements.items[{i}]: needs either "big" (text) or a numeric "value"')
         if not a.get("title"): err(f"achievements.items[{i}]: missing title")
+
+STOP_KINDS = {"request", "route", "queue", "retry", "breaker", "watch", "settled"}
+if "story" in c:
+    stops = c["story"].get("stops", [])
+    if len(stops) < 2: err("story.stops needs at least 2 stops (delete the story key to hide the section)")
+    if len(stops) > 9: warn("story.stops has more than 9 stops: the scroll gets long")
+    for i, st in enumerate(stops):
+        for k in ("station", "status", "title", "text"):
+            if not st.get(k): err(f"story.stops[{i}]: missing {k}")
+        if st.get("kind") not in STOP_KINDS: warn(f'story.stops[{i}] ({st.get("station")}): kind "{st.get("kind")}" has no drawing; use one of {sorted(STOP_KINDS)}')
+        if len(st.get("say", "")) > 32: warn(f'story.stops[{i}]: "say" is long for a speech bubble ({len(st["say"])} chars)')
+
+if "habits" in c:
+    for i, h in enumerate(c["habits"].get("items", [])):
+        for k in ("title", "text"):
+            if not h.get(k): err(f"habits.items[{i}]: missing {k}")
+
+for i, s_ in enumerate(c.get("hero", {}).get("stats", [])):
+    if not isinstance(s_.get("value"), (int, float)): err(f"hero.stats[{i}]: value must be a number")
+    if not s_.get("label"): err(f"hero.stats[{i}]: missing label")
 
 if "systems" in c:
     for i, s in enumerate(c["systems"].get("items", [])):

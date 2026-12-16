@@ -5,7 +5,7 @@ and the 1280x640 social-preview image.
   python scripts/capture_showcase.py                 # uses dist/
   python scripts/capture_showcase.py --out docs/img
 
-Writes: hero.gif, social-preview.png, hero.jpg, about.jpg, skills.jpg, work.jpg, systems.jpg,
+Writes: hero.gif, social-preview.png, story.jpg, ar-hero.jpg (if dist/ar exists), hero.jpg, about.jpg, skills.jpg, work.jpg, systems.jpg,
         achievements.jpg, contact.jpg, mobile-hero.jpg, mobile-work.jpg  (+ editorial-*.jpg if dist/editorial exists)
 Needs: pip install playwright pillow && playwright install chromium, and ffmpeg on PATH (for the GIF).
 """
@@ -94,6 +94,23 @@ async def run(dist, out):
                 await d.screenshot(path=f); jpg(f, os.path.join(out, f"{prefix}{sid}.jpg"), 1440)
             await d.close()
         await shots(sketch, "", ["about", "skills", "work", "systems", "achievements", "contact"])
+
+        # ---- story, parked about two thirds of the way along ----
+        d = await b.new_page(viewport={"width": 1440, "height": 900})
+        await d.goto("file://" + os.path.abspath(sketch))
+        await d.wait_for_timeout(2500)
+        if await d.evaluate("!!document.getElementById('storyPin')"):
+            await d.evaluate("var p=document.getElementById('storyPin'),n=document.querySelectorAll('#storySteps button').length,k=Math.round((n-1)*0.66),s=p.offsetHeight-innerHeight;window.scrollTo({top:p.getBoundingClientRect().top+scrollY+s*k/Math.max(1,n-1)+2,behavior:'instant'})")
+            await d.wait_for_timeout(2200)
+            f = os.path.join(tmp, "st.png"); await d.screenshot(path=f); jpg(f, os.path.join(out, "story.jpg"), 1440)
+        await d.close()
+        arabic = os.path.join(dist, "ar", "index.html")
+        if os.path.exists(arabic):
+            a = await b.new_page(viewport={"width": 1440, "height": 900})
+            await a.goto("file://" + os.path.abspath(arabic))
+            await a.wait_for_timeout(4200)
+            f = os.path.join(tmp, "ar.png"); await a.screenshot(path=f); jpg(f, os.path.join(out, "ar-hero.jpg"), 1440)
+            await a.close()
 
         m = await b.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=2)
         await m.goto("file://" + os.path.abspath(sketch))
