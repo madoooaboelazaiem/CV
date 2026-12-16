@@ -7,6 +7,6 @@
 
 Senior Software Engineer: full-stack, backend-first. Distributed payment systems, FinTech and AI.
 
-[![Portfolio preview](https://raw.githubusercontent.com/madoooaboelazaiem/portfolio/main/docs/img/hero.gif)](https://madoooaboelazaiem.github.io/portfolio/)
+[![Portfolio preview](https://raw.githubusercontent.com/madoooaboelazaiem/CV/main/docs/img/hero.gif)](https://madoooaboelazaiem.github.io/CV/)
 
-**[Open the portfolio](https://madoooaboelazaiem.github.io/portfolio/)** · [GitHub](https://github.com/madoooaboelazaiem) · [LinkedIn](https://linkedin.com/in/madoooaboelazaiem) · [Kaggle](https://kaggle.com/madoooaboelazaiem)
+**[Open the portfolio](https://madoooaboelazaiem.github.io/CV/)** · [GitHub](https://github.com/madoooaboelazaiem) · [LinkedIn](https://linkedin.com/in/madoooaboelazaiem) · [Kaggle](https://kaggle.com/madoooaboelazaiem)

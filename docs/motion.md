@@ -62,3 +62,13 @@ Per sticker, on first view (hero: right after load):
 Click/tap any sticker to redraw it. Reduced motion renders the final state.
 Big word: `-webkit-text-stroke` outline revealed by `clip-path` left→right, then filled; `fitBig()` scales it to ≤96% of the viewport whatever font loads.
 Doodles: inline SVG with `pathLength="1"`; `stroke-dashoffset 1→0` with per-path `--dd` delays draws them after the word.
+
+## Story: follow one payment (sketchbook v3)
+- **Pin:** `#storyPin` is `100vh + (stops−1) × 72vh` tall; `.story-stick` is sticky. Scroll progress `p ∈ [0,1]` maps to a float stop index `p × (n−1)`.
+- **Slip motion:** within each segment the slip rests for the first and last 30% and glides (smoothstep) in between, with a small hop, so it visibly parks at every station. The active stop flips at the segment midpoint.
+- **Stage:** one SVG drawn at load in a fixed coordinate space (200 units per station); boxes and pipes are double-stroked with a seeded jitter so they look hand-drawn but identical on every load. The SVG is scaled to the stage height; when wider than the screen, the track pans to keep the slip centred (that is the whole mobile strategy).
+- **Station micro-animations** run only while a station is active (`.st.on`): tap ripple, queue slots filling, retry arrow spinning with backoff bars growing 1-2-4, breaker lever opening with one red slip dropping into the "skipped" tray while two others pass, an eye scanning, a check drawing itself.
+- **Avatar:** the head-and-shoulders crop of the sticker sits above the active station and hops there (`transform` transition plus a keyframe hop), facing the direction of travel, with a handwritten speech bubble.
+- **Status stamp:** a rubber stamp in the red accent, re-thumped on every change.
+- **Accessibility:** the stage is `aria-hidden`; the full story is always in an ordered list (visually hidden while animated). With reduced motion the pin is removed, the scene shows the finished flow and the list is visible.
+- **RTL:** station x positions are mirrored (`VW − x`), so the payment travels right to left; the stage itself is forced `direction:ltr` so pan maths stay the same.

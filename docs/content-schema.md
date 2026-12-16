@@ -78,3 +78,34 @@ Project: `title`, `rail` (short label), `org`, `period`, `category`, `visual`, `
 
 ## footer
 `left`, `right`.
+
+## v3 additions (sketchbook theme)
+
+### hero.stats (optional)
+Count-up band under the hero. `[{value: number, prefix?, suffix?, label}]`, 3–4 items. Numbers only from the CV.
+`hero.ctaStory`: label of the hero button that scrolls to the story (shown only when `story` exists; it replaces "Explore work" and "Let's talk" in the hero to keep it to two buttons).
+
+### story (optional): "Follow one payment"
+A pinned scroll scene. Scrolling moves one payment slip through hand-drawn stations; every station is a chapter of the CV.
+| field | notes |
+|---|---|
+| kicker, heading, lede | as other sections |
+| stepLabel | word after the counter ("Step") |
+| note | small disclaimer under the card ("An illustrated sketch…, not a real transaction") |
+| skippedLabel | label under the breaker's tray (default "skipped") |
+| stops[] | 2–9 stops, in flow order |
+
+Each stop: `kind` (drawing: `request`, `route`, `queue`, `retry`, `breaker`, `watch`, `settled`), `station` (one word under the box), `status` (the red rubber stamp), `title`, `text` (facts from the CV), `from[]` (org chips), `say` (speech bubble, under ~30 characters), `cta: true` on the last stop to show Email / Résumé / LinkedIn buttons.
+The metaphor fits payment and backend engineers. For other domains keep the mechanics and change the words (a data engineer: ingest → validate → queue → transform → load → serve).
+
+### habits (optional): "How I work"
+`kicker`, `heading`, `lede`, `items: [{title, text, proof}]`: 4 is ideal. `proof` is the handwritten evidence line, taken from the CV.
+
+### experience: More outcomes
+`visiblePoints` (number): show this many points per role, then a "More outcomes (n)" toggle. `moreLabel`, `lessLabel` for the button.
+
+### Languages and right-to-left
+- `meta.lang` (`en`, `ar`, …) and `meta.dir` (`ltr` / `rtl`; Arabic, Hebrew, Persian and Urdu default to `rtl`).
+- `meta.alt: {label, href, lang}` adds a language switch to the nav (e.g. English page → `{"label":"العربية","href":"ar/index.html","lang":"ar"}`, Arabic page → `{"label":"English","href":"../","lang":"en"}`).
+- A second language lives in its own file (`site/content.ar.json`), built to `dist/ar/`. Keep it in step with `content.json` by hand: when you change a fact in one, change it in the other.
+- In right-to-left pages the layout mirrors (hero, doodles, story direction, achievement scroll); numbers stay left-to-right. Arabic uses Lalezar (headings), Marhey (handwritten accents) and Tajawal (body).
