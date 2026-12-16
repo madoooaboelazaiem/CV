@@ -4,7 +4,7 @@
 # Usage: ./scripts/gh-setup.sh [repo-name]      Free plans need a PUBLIC repo for Pages.
 set -euo pipefail
 
-REPO="${1:-portfolio}"
+REPO="${1:-CV}"
 DESC="${DESC:-Senior Software Engineer: full-stack, backend-first. Distributed payment systems, FinTech and AI. Interactive single-file portfolio, no framework.}"
 TOPICS="portfolio,portfolio-website,github-pages,personal-website,vanilla-js,canvas-animation,no-framework"
 

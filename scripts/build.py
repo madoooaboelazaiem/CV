@@ -177,6 +177,10 @@ def main():
               .replace("{{PORTRAIT}}", portrait or "data:image/gif;base64,R0lGODlhAQABAAAAACw=")
               .replace("{{CARD}}", card).replace("{{AVATAR}}", avatar).replace("{{CV_B64}}", cv)
               .replace("{{OG}}", "\n".join(og)).replace("{{SKETCH}}", sketch).replace("{{STICKER}}", sticker))
+    # language and writing direction come from content.meta (Arabic, Hebrew, Persian and Urdu default to right-to-left)
+    lang = meta.get("lang", "en")
+    rtl = meta.get("dir") == "rtl" or (not meta.get("dir") and lang.split("-")[0] in ("ar", "he", "fa", "ur"))
+    out = out.replace('<html lang="en">', f'<html lang="{html.escape(lang)}" dir="{"rtl" if rtl else "ltr"}">', 1)
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     open(a.out, "w", encoding="utf-8").write(out)
     kb = len(out.encode()) / 1024

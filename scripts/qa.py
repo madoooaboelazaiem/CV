@@ -8,7 +8,7 @@ Needs: playwright with chromium (pip install playwright && playwright install ch
 import asyncio, json, os, sys
 from playwright.async_api import async_playwright
 
-SECTIONS = ["about", "ai", "skills", "work", "systems", "experience", "learning", "achievements", "contact"]
+SECTIONS = ["story", "about", "habits", "ai", "skills", "work", "systems", "experience", "learning", "achievements", "contact"]
 
 async def run(path, out):
     os.makedirs(out, exist_ok=True)

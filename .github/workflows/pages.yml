@@ -32,7 +32,9 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Validate site/content.json (fails with a readable message on a typo)
-        run: python scripts/validate_content.py
+        run: |
+          python scripts/validate_content.py
+          if [ -f site/content.ar.json ]; then python scripts/validate_content.py site/content.ar.json; fi
 
       - name: Privacy check (warns about phone numbers in public files)
         run: python scripts/privacy_check.py

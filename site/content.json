@@ -2,7 +2,13 @@
   "meta": {
     "title": "Mohamed Salama — Senior Software Engineer, Full-stack",
     "description": "Mohamed Salama, Senior Software Engineer (full-stack, backend-first) and tech lead in Brussels. Distributed payment systems, FinTech and AI.",
-    "lang": "en"
+    "lang": "en",
+    "dir": "ltr",
+    "alt": {
+      "label": "العربية",
+      "href": "ar/index.html",
+      "lang": "ar"
+    }
   },
   "person": {
     "name": "Mohamed Salama",
@@ -77,7 +83,32 @@
       "AI"
     ],
     "sketchHint": "hover me to see the sketch",
-    "sketchHintTouch": "tap me to redraw"
+    "sketchHintTouch": "tap me to redraw",
+    "ctaStory": "Follow a payment",
+    "stats": [
+      {
+        "value": 8,
+        "suffix": "+",
+        "label": "years building software"
+      },
+      {
+        "value": 12,
+        "suffix": "+",
+        "label": "engineers led at Sylndr"
+      },
+      {
+        "prefix": "92→",
+        "value": 99,
+        "suffix": "%",
+        "label": "payment pipeline success"
+      },
+      {
+        "prefix": "~",
+        "value": 10,
+        "suffix": "×",
+        "label": "sales growth at Sylndr"
+      }
+    ]
   },
   "marquee": [
     "distributed systems",
@@ -95,6 +126,99 @@
     "Inngest",
     "Kubernetes"
   ],
+  "story": {
+    "kicker": "The journey",
+    "heading": [
+      "Follow one",
+      "payment."
+    ],
+    "lede": "Scroll to send one payment through the kind of system I build. Every stop is a chapter of my career.",
+    "stepLabel": "Step",
+    "statusLabel": "Status",
+    "note": "An illustrated sketch of a payment flow, not a real transaction.",
+    "stops": [
+      {
+        "kind": "request",
+        "station": "Tap",
+        "status": "Initiated",
+        "title": "It starts with a tap",
+        "text": "Every payment begins on a screen, and I build that side too: React and React Native at Sylndr, Vue.js dashboards at Features Analytics and LocusKey.",
+        "from": [
+          "Sylndr",
+          "Features Analytics",
+          "LocusKey"
+        ],
+        "say": "I build this side too."
+      },
+      {
+        "kind": "route",
+        "station": "API",
+        "status": "Routed",
+        "title": "Through the front door",
+        "text": "Typed APIs and services decide where it goes. As a founding member of Sylndr I architected NestJS microservices on AWS and GCP with 15+ integrations, including the Paymob payment gateway, and led 12+ engineers.",
+        "from": [
+          "Sylndr"
+        ],
+        "say": "Founding-team mode."
+      },
+      {
+        "kind": "queue",
+        "station": "Queue",
+        "status": "Queued",
+        "title": "Queued, never lost",
+        "text": "At Keytrade Bank the payment becomes a message. RabbitMQ and Kafka carry instant payments, SEPA direct debits and SWIFT transfers between services that speak gRPC and Protobuf.",
+        "from": [
+          "Keytrade Bank"
+        ],
+        "say": "Queues absorb the rush."
+      },
+      {
+        "kind": "retry",
+        "station": "Retry",
+        "status": "Retrying",
+        "title": "If it fails, back off",
+        "text": "Event-driven execution with exponential backoff replaced legacy SQL jobs for standing orders: 50% faster, and able to scale horizontally.",
+        "from": [
+          "Keytrade Bank"
+        ],
+        "say": "Wait, then try again."
+      },
+      {
+        "kind": "breaker",
+        "station": "Breaker",
+        "status": "Isolated",
+        "title": "One bad record, not a bad day",
+        "text": "A record that keeps failing is set aside and handled on its own, so the batch keeps flowing. I designed and built this skip-record circuit breaker on my own: pipeline success from 92% to 99%.",
+        "from": [
+          "Keytrade Bank"
+        ],
+        "say": "Skip it, keep going."
+      },
+      {
+        "kind": "watch",
+        "station": "Watch",
+        "status": "Verified",
+        "title": "Watched by metrics and models",
+        "text": "Success metrics and real-time anomaly detection on Dynatrace and Elasticsearch. AI has been part of the watching since trade surveillance in Nivelles; today I orchestrate LLMs and build Claude skills on the same foundations.",
+        "from": [
+          "Keytrade Bank",
+          "Features Analytics",
+          "AI"
+        ],
+        "say": "Trust, but verify."
+      },
+      {
+        "kind": "settled",
+        "station": "Settled",
+        "status": "Settled",
+        "title": "Settled. Your turn.",
+        "text": "8+ years from the first tap to the final ledger entry. If you are building something that moves money or data, let’s talk.",
+        "from": [],
+        "say": "Done. What’s next?",
+        "cta": true
+      }
+    ]
+  },
   "about": {
     "heading": [
       "Hi, I'm",
@@ -180,6 +304,36 @@
       ]
     ],
     "quote": "Solid foundations first. Then let the models work."
+  },
+  "habits": {
+    "kicker": "How I work",
+    "heading": [
+      "Four habits behind",
+      "every release."
+    ],
+    "lede": "What stays the same from one system to the next.",
+    "items": [
+      {
+        "title": "Isolate failure",
+        "text": "One bad record should never stop the batch. Circuit breakers, retries that back off, and failures that stay contained.",
+        "proof": "92% → 99% pipeline success"
+      },
+      {
+        "title": "Measure before claiming",
+        "text": "Success metrics and anomaly alerts first, so problems show up on a dashboard before they reach a customer.",
+        "proof": "Real-time anomaly detection on payments"
+      },
+      {
+        "title": "Make the team faster",
+        "text": "Runbooks, architecture docs, code review standards, CI/CD and mentoring, so new engineers ship early.",
+        "proof": "30% faster onboarding · 12+ engineers led"
+      },
+      {
+        "title": "AI on solid foundations",
+        "text": "Durable workflows instead of polling, an orchestrator that checks every model’s work, and skills that encode how the team builds.",
+        "proof": "Claude skills · Inngest · multi-LLM orchestration"
+      }
+    ]
   },
   "ai": {
     "heading": [
@@ -1408,7 +1562,10 @@
         "points": [],
         "tags": []
       }
-    ]
+    ],
+    "moreLabel": "More outcomes",
+    "lessLabel": "Fewer outcomes",
+    "visiblePoints": 3
   },
   "learning": {
     "heading": [
