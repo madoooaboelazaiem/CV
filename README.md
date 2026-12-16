@@ -57,7 +57,7 @@ Two themes from the same content:
 | Look | Graph paper, tape, doodles, Anton and Caveat | Cream and navy magazine, Inter Tight and Instrument Serif |
 | Hero | Character sketches itself, hover erases to pencil | Halftone portrait; scratch it to reveal code, queues and the character, which looks at the cursor |
 
-Also: an Arabic version with a mirrored right-to-left layout (`/ar/`), light and dark themes, a built-in [content editor](#editing-the-content), respect for `prefers-reduced-motion`, and a keyboard-friendly layout with a skip link and visible focus.
+Also: French (`/fr/`), Spanish (`/es/`) and Arabic (`/ar/`, mirrored right-to-left) versions behind a language menu, light and dark themes, a built-in [content editor](#editing-the-content), respect for `prefers-reduced-motion`, and a keyboard-friendly layout with a skip link and visible focus.
 
 ## Preview
 
@@ -130,7 +130,7 @@ All copy lives in [`site/content.json`](site/content.json). The full field list 
 
 > **Download index.html** in the panel is for hosting the single file somewhere else. On GitHub Pages the site is rebuilt from `site/content.json` on every push, so a downloaded file is overwritten by the next deploy. Use **Copy JSON** here.
 
-**Arabic page:** its text lives in [`site/content.ar.json`](site/content.ar.json) and is edited the same way (open `/ar/#edit`). When a fact changes, change it in both files.
+**Other languages:** each one lives in its own file, [`site/content.fr.json`](site/content.fr.json), [`site/content.es.json`](site/content.es.json), [`site/content.ar.json`](site/content.ar.json), edited the same way (open `/fr/#edit`). When a fact changes, change it in every file. To add a language, copy a file to `site/content.<code>.json`, translate it, and add it to `meta.langs` in every file; the next build publishes it at `/<code>/`.
 
 **2. Edit the file directly**
 
@@ -174,7 +174,7 @@ After changing images, run `make showcase` to refresh the README screenshots and
 ```
 .
 ├── site/content.json            all site text: the one file you edit
-├── site/content.ar.json         Arabic text, built to /ar/ (optional; delete it to drop the Arabic page)
+├── site/content.<lang>.json     fr, es, ar…: one file per language, built to /<lang>/ (optional; delete one to drop it)
 ├── assets/                      avatar.png, photo.png, card.png, cv.pdf
 ├── templates/                   template-sketch.html, template.html (editorial)
 ├── scripts/
